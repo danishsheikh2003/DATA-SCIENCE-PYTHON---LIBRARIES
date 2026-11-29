@@ -12,7 +12,7 @@ def hello_home():
 
 @app.route("/<name>")
 def user(name):
-    return f"Ha Bol be Jhatu {name}"
+    return f"<h1>Ha Bol be Jhatu {name}"
 
 @app.route("/about/test")
 def about():
@@ -30,3 +30,12 @@ def games():
 if __name__ == "__main__":
     app.run(debug=True)
 
+
+# Kaam	        Command
+# Create	    python -m venv flaskenv
+# Activate	    flaskenv\Scripts\activate
+# Deactivate	deactivate
+
+
+# pip freeze > requirements.txt
+# pip install -r requirements.txt 
