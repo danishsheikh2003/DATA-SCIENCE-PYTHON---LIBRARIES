@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Danish",
+        "salary": 35000,
+        "department": "AI"
+    },
+    {
+        "name": "Rahul",
+        "salary": 40000,
+        "department": "IT"
+    },
+    {
+        "name": "Priya",
+        "salary": 45000,
+        "department": "HR"
+    },
+    {
+        "name": "Aman",
+        "salary": 60000,
+        "department": "Data Science"
+    }
+]
